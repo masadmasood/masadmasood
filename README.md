@@ -1,5 +1,5 @@
 <h1 align="center">Asad Masood</h1>
-<h3 align="center">React & Next.js Developer &nbsp;·&nbsp; Full Stack &nbsp;·&nbsp; Node.js</h3>
+<h3 align="center">Software &amp; Product Engineer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=1500&color=6E6E6E&center=true&vCenter=true&width=600&lines=Building+workflow-driven+web+applications;React+·+Next.js+·+TypeScript+·+Node.js;Government+·+SaaS+·+ERP+platforms;Clean+code.+Scalable+architecture.+Real+delivery." alt="Typing SVG" />
@@ -27,9 +27,11 @@
 
 ## About
 
-React & Next.js developer with hands-on experience delivering business systems, SaaS products, and workflow-driven platforms across **government, remote, and on-site environments**.
+I’m **Muhammad Asad Masood**, a full-stack engineer at **Telzyx** in Pakistan. I build web and mobile applications and work on SaaS, ERP and public-sector software.
 
-Worked on a live US government workforce platform, ERP-style SaaS products for a Canadian AI company, and independently built **VCCS** — a live AI-powered career guidance platform for Pakistani students at [vccs.com.pk](https://vccs.com.pk).
+I’m interested in **forward deployed engineering** — working with users to understand their workflows, integrate existing systems and get software into production.
+
+My core languages are JavaScript and Java. I also use TypeScript, React, Angular, Next.js, Node.js, React Native and Python.
 
 Currently pursuing **MS Software Engineering** at University of Chenab. Open to full-time remote roles and freelance projects.
 
@@ -37,16 +39,23 @@ Currently pursuing **MS Software Engineering** at University of Chenab. Open to 
 
 ## Experience
 
-**Frontend Engineer (Contract)** &nbsp;·&nbsp; NYC OTI — Worker Connect &nbsp;·&nbsp; *Jan 2026 – Apr 2026*
-- Live government workforce platform · ticket-based updates · role-aware screens · legacy React modernization
+**Full Stack Engineer · Telzyx** · *Jun 2026 – Present*
 
-**Full Stack Engineer** &nbsp;·&nbsp; Minds Tek AI &nbsp;·&nbsp; *Jul 2025 – Dec 2025*
-- ERP-style modules · timesheets, contracts, dashboards · approval chains · reusable UI systems · API integration
+- Build client applications with Next.js and Node.js, integrate REST APIs and manage Vercel releases.
 
-**Full Stack Engineer** &nbsp;·&nbsp; VCCS — Independent Product &nbsp;·&nbsp; *2024 – 2025*
-- Built & launched AI-powered career counseling platform · full ownership: frontend, backend, AI integration, testing · live at [vccs.com.pk](https://vccs.com.pk)
+**Java & JavaScript Developer · NYC OTI (short-term contract)** · *Feb 2026 – May 2026*
 
-**Frontend Developer** &nbsp;·&nbsp; Softlinks, Islamabad &nbsp;·&nbsp; *Aug 2024 – Feb 2025*
+- Helped migrate [Worker Connect](https://asadmasood.com/work/worker-connect/) from Java to React, preserving role-based workflows on a live government platform.
+
+**MERN Stack Developer · MindsTek AI** · *Sep 2024 – Jan 2026*
+
+- Built approval dashboards and Express APIs for [Timesheet](https://asadmasood.com/work/timesheet/), an ERP system for time tracking and reporting.
+
+**Founder & Full Stack Engineer · VCCS** · *Dec 2024 – May 2025*
+
+- Researched, built and launched [VCCS](https://asadmasood.com/work/vccs/), a career guidance platform for students. Built FastAPI services and fine-tuned Phi-4 for degree recommendations.
+
+**Frontend Developer Intern** &nbsp;·&nbsp; Softlinks, Islamabad &nbsp;·&nbsp; *Aug 2024 – Feb 2025*
 - React interfaces · REST API integration · on-site team delivery · production standards
 
 ---
