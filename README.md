@@ -10,7 +10,10 @@
 </p>
 
 <p align="center">
-  <img src="./profile.svg" alt="Asad Masood — about me, contact, VCCS, professional experience, technical skills, and work with me" width="100%" />
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/masadmasood/masadmasood/main/profile-mobile.svg" />
+    <img src="./profile.svg" alt="Asad Masood — about me, contact, VCCS, professional experience, technical skills, and work with me" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
