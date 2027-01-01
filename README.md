@@ -17,7 +17,7 @@ I’m interested in forward deployed engineering. I like working directly with t
 
 ## Selected work
 
-### VCCS · Virtual Career Counseling System
+### VCCS · Virtual Career Counseling for Student
 
 I founded, built and launched VCCS to help students in Pakistan explore careers, compare degrees and understand which programs fit their interests.
 
@@ -37,7 +37,7 @@ I helped modernize New York City’s workforce platform across the full stack wh
 | --- | --- | --- |
 | Telzyx | Full Stack Engineer | Jun 2026 – Present |
 | NYC OTI | Java & JavaScript Developer (contract) | Feb – May 2026 |
-| MindsTek AI | MERN Stack Developer | Sep 2024 – Jan 2026 |
+| MindsTek AI | Full Stack Engineer | Sep 2024 – Jan 2026 |
 | VCCS | Founder & Full Stack Engineer | Dec 2024 – May 2025 |
 | Softlinks | Frontend Developer Intern | Aug 2024 – Feb 2025 |
 
